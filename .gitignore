@@ -1,0 +1,36 @@
+# ── Auditing Workflow .gitignore ────────────────────────────────────────────
+# Push ONLY the repo scaffolding and the skills (.claude/skills/**, CLAUDE.md).
+# Never push client compliance docs, input articles, or generated output.
+
+# OS / editor cruft
+.DS_Store
+**/.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ── Client / private data — DO NOT PUBLISH ──────────────────────────────────
+# Client compliance rule docs (per-client folders + generated directory.md)
+/Compliance Folder/
+
+# Inputs the user hands in to be audited
+/Input file to check/
+
+# ── Skill outputs (regenerated on every run) ────────────────────────────────
+# Normalized inputs, findings JSON, and rendered HTML reports.
+/compliance-audit/data/
+/compliance-audit/results/
+
+# Generic catch-alls for any future skill following the workspace convention
+# (<skill-name>/data/ and <skill-name>/results/ at the repo root).
+/*/data/
+/*/results/
+
+# Per-skill working memory, if used
+MEMORY.md

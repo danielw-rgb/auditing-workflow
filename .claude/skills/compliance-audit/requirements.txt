@@ -1,0 +1,7 @@
+# Optional dependencies for compliance-audit.
+# Plain Markdown/txt auditing needs NONE of these (stdlib only).
+# Install only the formats you actually feed in:
+
+beautifulsoup4    # .html / .htm inputs + annotate_brief.py
+openpyxl          # .xlsx / .xls inputs
+python-docx       # .docx inputs
